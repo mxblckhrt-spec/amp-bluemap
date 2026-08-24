@@ -1,0 +1,15 @@
+[
+    {
+        "UpdateStageName": "BlueMap CLI Download",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "GithubRelease",
+        "UpdateSourceArgs": "BlueMap-Minecraft/BlueMap",
+        "UpdateSourceData": "bluemap-{{BlueMapVersion}}-cli.jar",
+        "UpdateSourceVersion": "v{{BlueMapVersion}}",
+        "UpdateSourceTarget": "{{$FullBaseDir}}",
+        "UnzipUpdateSource": false,
+        "OverwriteExistingFiles": true,
+        "DeleteAfterExtract": false,
+        "SkipOnFailure": false
+    }
+]

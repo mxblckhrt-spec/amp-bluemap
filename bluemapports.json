@@ -1,0 +1,9 @@
+[
+    {
+        "Protocol": "TCP",
+        "Port": 8100,
+        "Ref": "WebPort",
+        "Name": "BlueMap Web",
+        "Description": "BlueMap built-in HTTP webserver. Keep BlueMap's config/webserver.conf port at 8100 unless you also change this binding."
+    }
+]

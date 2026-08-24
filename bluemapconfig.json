@@ -1,0 +1,91 @@
+[
+    {
+        "DisplayName": "BlueMap Version",
+        "Category": "BlueMap:map:1",
+        "Subcategory": "Application:settings:1",
+        "Description": "BlueMap CLI release to install. Update the instance after changing this. Version 5.22 requires Java 25.",
+        "Keywords": "bluemap,version,update",
+        "FieldName": "BlueMapVersion",
+        "InputType": "text",
+        "ParamFieldName": "BlueMapVersion",
+        "DefaultValue": "5.22",
+        "Required": true,
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Run Mode",
+        "Category": "BlueMap:map:1",
+        "Subcategory": "Application:settings:1",
+        "Description": "Use Initialize on the first start. It creates BlueMap's config files and then exits. After configuring core.conf and your maps, select Render + Auto-update + Webserver.",
+        "Keywords": "run,mode,render,webserver,initialize",
+        "FieldName": "RunMode",
+        "InputType": "enum",
+        "ParamFieldName": "RunMode",
+        "DefaultValue": "",
+        "Required": true,
+        "EnumValues": {
+            "": "Initialize / generate configuration",
+            "-r -u -w": "Render + Auto-update + Webserver",
+            "-r -w": "Render + Webserver",
+            "-u -w": "Auto-update + Webserver",
+            "-w": "Webserver only",
+            "-r": "Render once"
+        }
+    },
+    {
+        "DisplayName": "Minimum Memory",
+        "Category": "BlueMap:map:1",
+        "Subcategory": "Java:java:2",
+        "Description": "Initial Java heap in MB.",
+        "Keywords": "java,memory,xms",
+        "FieldName": "MinMemory",
+        "InputType": "number",
+        "ParamFieldName": "MinMemory",
+        "DefaultValue": "1024",
+        "MinValue": 256,
+        "MaxValue": 65536,
+        "Increment": 256,
+        "Suffix": " MB",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Maximum Memory",
+        "Category": "BlueMap:map:1",
+        "Subcategory": "Java:java:2",
+        "Description": "Maximum Java heap in MB. 4096-8192 MB is a sensible starting point for a modded 1.21.1 map renderer.",
+        "Keywords": "java,memory,xmx",
+        "FieldName": "MaxMemory",
+        "InputType": "number",
+        "ParamFieldName": "MaxMemory",
+        "DefaultValue": "8192",
+        "MinValue": 512,
+        "MaxValue": 65536,
+        "Increment": 256,
+        "Suffix": " MB",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Additional Java Arguments",
+        "Category": "BlueMap:map:1",
+        "Subcategory": "Java:java:2",
+        "Description": "Optional extra JVM arguments. Usually leave empty.",
+        "Keywords": "java,args,jvm",
+        "FieldName": "AdditionalJavaArgs",
+        "InputType": "text",
+        "ParamFieldName": "AdditionalJavaArgs",
+        "DefaultValue": "",
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Additional BlueMap Arguments",
+        "Category": "BlueMap:map:1",
+        "Subcategory": "Application:settings:1",
+        "Description": "Optional extra BlueMap CLI flags. Use only if you know the BlueMap CLI syntax.",
+        "Keywords": "bluemap,args,cli",
+        "FieldName": "AdditionalBlueMapArgs",
+        "InputType": "text",
+        "ParamFieldName": "AdditionalBlueMapArgs",
+        "DefaultValue": "",
+        "EnumValues": {}
+    }
+]
