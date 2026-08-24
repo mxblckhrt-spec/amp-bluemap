@@ -12,26 +12,26 @@
         "Required": true,
         "EnumValues": {}
     },
-    {
-        "DisplayName": "Run Mode",
-        "Category": "BlueMap:map:1",
-        "Subcategory": "Application:settings:1",
-        "Description": "Use Initialize on the first start. It creates BlueMap's config files and then exits. After configuring core.conf and your maps, select Render + Auto-update + Webserver.",
-        "Keywords": "run,mode,render,webserver,initialize",
-        "FieldName": "RunMode",
-        "InputType": "enum",
-        "ParamFieldName": "RunMode",
-        "DefaultValue": "",
-        "Required": true,
-        "EnumValues": {
-            "": "Initialize / generate configuration",
-            "-r -u -w": "Render + Auto-update + Webserver",
-            "-r -w": "Render + Webserver",
-            "-u -w": "Auto-update + Webserver",
-            "-w": "Webserver only",
-            "-r": "Render once"
-        }
-    },
+{
+    "DisplayName": "Run Mode",
+    "Category": "BlueMap:map:1",
+    "Subcategory": "Application:settings:1",
+    "Description": "Select how BlueMap should run. Use Initialize on the first start.",
+    "Keywords": "run,mode,render,webserver,initialize",
+    "FieldName": "RunMode",
+    "InputType": "enum",
+    "ParamFieldName": "RunMode",
+    "DefaultValue": "--help",
+    "Required": true,
+    "EnumValues": {
+        "--help": "Initialize / first start",
+        "-r -u -w": "Render + Auto-update + Webserver",
+        "-r -w": "Render + Webserver",
+        "-u -w": "Auto-update + Webserver",
+        "-w": "Webserver only",
+        "-r": "Render once"
+    }
+},
     {
         "DisplayName": "Minimum Memory",
         "Category": "BlueMap:map:1",
